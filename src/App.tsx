@@ -1,7 +1,8 @@
 import './App.css'
 import { greeting } from './greeting'
+import NotFound from './NotFound'
 
-function App() {
+function Home() {
   return (
     <main>
       <h1>Autopilot Ship Test</h1>
@@ -10,5 +11,9 @@ function App() {
   )
 }
 
-export default App
+function App() {
+  const path = window.location.pathname.replace(/\/+$/, '') || '/'
+  return path === '/' ? <Home /> : <NotFound />
+}
 
+export default App
