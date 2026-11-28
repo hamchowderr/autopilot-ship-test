@@ -12,3 +12,9 @@
   padding: 1rem 0;
   text-align: center;
 }
+
+.build-info {
+  font-size: 0.75rem;
+  text-align: center;
+  opacity: 0.6;
+}

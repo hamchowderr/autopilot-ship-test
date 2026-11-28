@@ -1,5 +1,6 @@
 import './App.css'
 import About from './About'
+import BuildInfo from './BuildInfo'
 import Footer from './Footer'
 import { greeting } from './greeting'
 
@@ -24,6 +25,7 @@ function App({ path = window.location.pathname }: AppProps) {
         <a href="/">Home</a> · <a href="/about">About</a>
       </nav>
       <main>{isAbout ? <About /> : <Home />}</main>
+      <BuildInfo />
       <Footer />
     </>
   )
